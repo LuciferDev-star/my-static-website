@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vsavasvaas",
+  "compatibility_date": "2025-09-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Traveling-Landing-Page-main"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
